@@ -1,0 +1,56 @@
+# Privacy Policy – Sarin Inn
+
+**Last Updated: December 30, 2026**
+
+## 1. Introduction
+
+Welcome to Sarin Inn (စာရင်းအင်း). Your privacy is important to us. This Privacy Policy explains how Sarin Inn handles your information when you use our mobile application.
+
+## 2. Information We Store
+
+Sarin Inn is designed as an offline personal finance management application.
+
+Information you enter may include:
+- Income and expense records
+- Transaction descriptions and dates
+- Categories
+- Personal financial notes and settings
+
+This information is stored locally on your device.
+
+## 3. Data Collection and Sharing
+
+Sarin Inn does not operate an online account system or a server for collecting your financial records.
+
+We do not intentionally collect, upload, sell, or share your personal financial records with third parties.
+
+## 4. Data Storage and Security
+
+Your financial information is stored on your device. You are responsible for protecting access to your device.
+
+If you uninstall the application or clear its app data, locally stored information may be lost.
+
+## 5. Backup and Export
+
+The application may provide backup, restore, and CSV export features.
+
+Files exported or backed up by you are stored or shared according to your device settings and your chosen destination. Please keep your backup files secure.
+
+## 6. Internet Connection
+
+The application is designed to support offline use. Features that require external services, if introduced in future versions, will be explained in an updated Privacy Policy.
+
+## 7. Children's Privacy
+
+Sarin Inn is a general personal finance application and is not specifically designed to collect personal information from children.
+
+## 8. Changes to This Privacy Policy
+
+We may update this Privacy Policy when the application or its features change. Any updates will be published on this page.
+
+## 9. Contact Us
+
+If you have questions about this Privacy Policy, please contact:
+
+**Developer:** Sarin Inn  
+**Email:** [Contact Email]
